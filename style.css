@@ -1,0 +1,103 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #9400D3; /* Vibrant Purple */
+    font-family: 'Quicksand', sans-serif;
+    color: white;
+    text-align: center;
+    min-height: 100vh;
+}
+
+/* Header & Typography */
+header {
+    padding-top: 40px;
+}
+
+h1 {
+    font-family: 'Fredoka One', cursive;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 0 20px;
+    margin-bottom: 15px;
+}
+
+.nav-btn {
+    background-color: #fdf2ff; /* Off-white / light violet */
+    color: #4b0082;
+    text-decoration: none;
+    padding: 8px 20px;
+    border-radius: 12px; /* Pill shape */
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: transform 0.2s ease;
+}
+
+.nav-btn:hover {
+    transform: scale(1.05);
+    background-color: #ffffff;
+}
+
+.nav-divider {
+    border: none;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.5);
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* Main Card */
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.content-card {
+    background-color: #fffafa; /* Very light pinkish-white */
+    color: #333;
+    width: 100%;
+    max-width: 650px;
+    padding: 60px 40px;
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.logo-container {
+    background-color: black;
+    display: inline-block;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.logo {
+    width: 150px;
+    height: auto;
+    display: block;
+}
+
+/* Text Styles */
+.welcome-text {
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.sub-text {
+    font-size: 1rem;
+    color: #555;
+}

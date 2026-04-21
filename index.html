@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOLYOURS - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@400;500&display=swap" rel="stylesheet">
+
+    <style>
+        .page-content { display: none; }
+        .active { display: block; }
+        
+        .nav-btn { 
+            cursor: pointer; 
+            border: none; 
+            font-family: 'Quicksand', sans-serif; 
+            padding: 8px 18px; 
+            margin: 5px 3px; 
+            border-radius: 50px; 
+            background-color: white;
+            color: #4b0082;
+            font-weight: bold;
+            transition: 0.3s;
+            display: inline-block; 
+        }
+        
+        .nav-btn:hover { 
+            background-color: #e0b0ff; 
+        }
+
+        /* In-update para hindi lumampas ang puting box sa phone */
+        .content-card {
+            background-color: white;
+            margin: 20px auto;
+            padding: 30px 20px;
+            border-radius: 30px;
+            width: 90%;
+            max-width: 800px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .img-container {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        /* In-update para hindi lumampas ang photos sa kahit anong device */
+        .web-img {
+            display: block;
+            margin: 0 auto 15px;
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        nav {
+            text-align: center;
+            padding: 10px;
+        }
+
+        /* Style para sa SocMed alignment */
+        .socmed-item {
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            margin-bottom: 10px;
+            max-width: 300px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to HOLYOURS Website</h1>
+        <nav>
+            <button onclick="showPage('home')" class="nav-btn">Home</button>
+            <button onclick="showPage('about')" class="nav-btn">About Me</button>
+            <button onclick="showPage('contact')" class="nav-btn">SocMed Account</button>
+            <button onclick="showPage('environment')" class="nav-btn">My Environment</button>
+            <button onclick="showPage('goals')" class="nav-btn">My Goals</button>
+            <button onclick="showPage('future')" class="nav-btn">My Future Me</button>
+            <button onclick="showPage('others')" class="nav-btn">My Street Photography</button>
+            <button onclick="showPage('brand')" class="nav-btn">My Brand, My Logo</button>
+            <button onclick="showPage('thanks')" class="nav-btn">Thank you</button>
+        </nav>
+        <hr class="nav-divider">
+    </header>
+
+    <main>
+        <div class="content-card">
+            
+            <div id="home" class="page-content active">
+                <h4>This is my simple but meaningful website!💜</h4><br>
+                <p>On this website, you will find information about me, my social media accounts, the environment I live in, my life goals, my future self, my best street photography, the logo I personally created, and the inspiration behind the website's name, HOLYOURS.</p><br>
+                <h4>I hope you enjoy visiting my simple but meaningful website!💜</h4>
+            </div>
+
+            <div id="about" class="page-content">
+                <h2 style="color: #4b0082;">About Me</h2><br>
+                <p>Name: Sherwin O. Rivera<br>
+                   Age: 19 Years Old<br>
+                   Religion: Roman Catholic<br>
+                   Birthday: June 30, 2006<br>
+                   Zodiac Sign: Cancer<br>
+                   Status: Single
+                </p><br>
+                <h2 style="color: #4b0082;">My Favorites</h2><br>
+                <p>Animal: Dog<br>
+                   Color: Violet<br>
+                   Food: Carbonara<br>
+                   Dessert: Chocolate Ice Cream Cake<br>
+                   Holiday: Christmas and Holy Week<br>
+                   Song: Beautiful in White<br>
+                   Movie Genre: Comedy and Horror
+                </p><br>
+                <h2 style="color: #4b0082;">My Hobbies</h2><br>
+                <p>My hobby is watching comedy, horror, and vlogs. This is my way of relaxing, and also whenever I watch comedy shows I can easily forget all my problems and relieve my stress.</p>
+            </div>
+
+            <div id="contact" class="page-content">
+                <h2 style="color: #4b0082;">Social Media Account</h2><br>
+                <div class="socmed-item">
+                    <img src="FB.png.png" alt="FB" style="width: 25px; height: auto; margin-right: 10px;">
+                    <span>Facebook: Sherwin Rivera</span>
+                </div>
+                <div class="socmed-item">
+                    <img src="IG.png.png" alt="IG" style="width: 25px; height: auto; margin-right: 10px;">
+                    <span>Instagram: sherwin_rivera19</span>
+                </div>
+                <div class="socmed-item">
+                    <img src="YT.png.png" alt="YT" style="width: 25px; height: auto; margin-right: 10px;">
+                    <span>Youtube: Sherwin Rivera</span>
+                </div>
+            </div>
+
+            <div id="environment" class="page-content">
+                <h2 style="color: #4b0082;">My Environment</h2><br>
+                <p>I am proud of my barangay specifically in guitnang bayan 2, because this is the place where I was born and grew. Also, this is the vibrant home of the annual Kakanin Festival, an event that brings our entire community together to celebrate and showcase our rich local culture through traditional Filipino rice cakes like puto, kutsinta, and bibingka. Every year, neighbors collaborate to prepare dishes, decorate our streets, and welcome visitors from nearby areas, making it a truly special gathering. I am also proud of our street, of course, because we have built a strong bond as neighbors; whenever a disaster like heavy floods or typhoons strikes in our area. We immediately step up to help one another sharing supplies, securing each other's homes, and supporting families who need extra care.</p>
+                <div class="img-container">
+                    <img src="street1.png.jpg" alt="Street 1" class="web-img">
+                    <img src="street2.png.jpg" alt="Street 2" class="web-img">
+                </div>
+            </div>
+
+            <div id="goals" class="page-content">
+                <h2 style="color: #4b0082;">My Goals</h2><br>
+                <p>• I want to finish my college journey</p>
+                <p>• I want to have a good grades</p>
+                <p>• I want to improve my communication skills</p>
+                <p>• I want to be a licensed teacher</p>
+                <p>• I want to build my own dream house together with my parents</p>
+            </div>
+
+            <div id="future" class="page-content">
+                <h2 style="color: #4b0082;">My Future Me</h2><br>
+                <p>In the future, I see my self as a committed teacher who guides students to learn and grow while fostering their individual skills and potential. I also imagine living in my dream house with my family, where we can bond regularly, share life’s journey, and come together to celebrate every special occasion with warmth and love.</p>
+            </div>
+
+            <div id="others" class="page-content">
+                <h2 style="color: #4b0082;">My Best Photo in Street Photography</h2><br>
+                <h3 style="color:black;">Happy Together Memories</h3>
+                <div class="img-container">
+                    <img src="other2.png.jpg" alt="Photography 2" class="web-img">
+                    <h4><p>1. What Story does your photo tell?</p></h4>
+                    <p>• it is shown in the picture the group of friends having fun, capturing a happy moment together ourdoors.</p><br>
+                    <h4><p>2. Why did you choose this subject?</p></h4>
+                    <p>• I chose this because this subject shows the friendship that they have and the joy being together.</p><br>
+                    <h4><p>3. What elements make your photo effective?</p></h4>
+                    <p>• Bring natural light, clear focus to the subject, and genuine happy expressions that make it lively and nice.</p><br>
+                    <h4><p>4. What challenges did you encounter?</p></h4>                    
+                    <p>• It was hard to capture everyone well with the busy background and people moving</p><br>
+                    <h4><p>5. How can you improve next time?</p></h4>
+                    <p>• I'll try to find a cleaner background and hold the camera steadier</p><br><br>
+                <h3 style="color:black;">Street Treats</h3><br>
+                    <img src="other1.png.jpg" alt="Photography 1" class="web-img"><br>
+                <h3 style="color:black;">Everyday Journey of Students</h3><br>
+                    <img src="other3.png.jpg" alt="Photography 3" class="web-img">
+                </div>
+            </div>
+
+            <div id="brand" class="page-content">
+                <div class="logo-container">
+                    <img src="holyours.png.jpg" alt="HOLYOURS Logo" class="logo"><br>
+                </div>
+                <p>"Faith is made for you." A blend of "Holy" (dedicated to God) and "Yours" (made personally for you). Letters H and Y are merged, with H under Y. A cross sits at the center, symbolizing faith and hope.</p>
+            </div>
+
+            <div id="thanks" class="page-content">
+                <h2 style="color: #4b0082;">Thank you!</h2><br>
+                <p>Thank you for visiting my simple website!💜💜</p>
+            </div>
+
+        </div> 
+    </main>
+
+    <script>
+        function showPage(pageId) {
+            var sections = document.getElementsByClassName('page-content');
+            for (var i = 0; i < sections.length; i++) {
+                sections[i].classList.remove('active');
+            }
+            document.getElementById(pageId).classList.add('active');
+        }
+    </script>
+    
+</body>
+</html>
